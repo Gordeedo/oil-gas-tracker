@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker volumes (data lives in a named Docker volume, not here)
+pgdata/
+
+# Local file-transfer staging (not part of the project)
+_to_delete/
+*.zip
